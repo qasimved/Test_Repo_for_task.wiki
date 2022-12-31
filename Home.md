@@ -1,0 +1,3 @@
+# Data Pipeline for TLC
+## Introduction
+The first step towards solving this problem is to design a data pipeline or, more specifically, an ETL or ELT pipeline. There are a lot of options to choose tools for this situation but I decided to go with Google Cloud Platform (GCP) because it’s a secure, reliable, and scalable solution that helps them improve the speed and frequency of implementation of new products and features or process petabytes of data and also a free trial. I am using 3-Tier layer architecture for this solution in which each layer is responsible for one of the aspects of ELT.
